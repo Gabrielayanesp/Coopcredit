@@ -15,7 +15,7 @@ public class RiskCentralAdapter implements RiskCentralPort {
 
     private final RestTemplate restTemplate = new RestTemplate();
 
-    // Apuntamos al controlador Mock que acabamos de crear en el mismo puerto 8080
+    //
     private final String RISK_SERVICE_URL = "http://localhost:8080/risk-mock/evaluate";
 
     @Override
